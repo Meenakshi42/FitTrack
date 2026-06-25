@@ -6,7 +6,7 @@
 }
 
 body{
-    background:#f8fafc;
+    background:#FFF9E6;
 }
 
 /* Navbar */
@@ -23,7 +23,7 @@ nav{
 .logo{
     font-size:28px;
     font-weight:bold;
-    color:#4f46e5;
+    color:#EFBF04;
 }
 
 nav ul{
@@ -42,7 +42,9 @@ nav ul li a{
 
 .hero{
     text-align:center;
-    padding:100px 20px;
+    padding:120px 20px;
+    background:linear-gradient(135deg,#F6D365,#FDE68A);
+    color:#333333;
 }
 
 .hero h1{
@@ -57,13 +59,9 @@ nav ul li a{
 }
 
 .btn{
-    display:inline-block;
-    margin-top:30px;
-    text-decoration:none;
-    background:#4f46e5;
-    color:white;
-    padding:12px 25px;
-    border-radius:8px;
+    background:#EFBF04;
+    color:#333333;
+    font-weight:bold;
 }
 
 /* Features */
