@@ -216,3 +216,50 @@ footer p{
     border-radius:10px;
     box-shadow:0 2px 10px rgba(0,0,0,0.1);
 }
+
+
+
+/* About Page */
+
+.vision,
+.story{
+    text-align:center;
+    padding:70px 10%;
+}
+
+.vision h1,
+.story h2{
+    margin-bottom:20px;
+}
+
+.team{
+    padding:60px 8%;
+}
+
+.team h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.team-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.team-card{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.roles{
+    padding:60px 8%;
+}
+
+.roles h2{
+    text-align:center;
+    margin-bottom:40px;
+}
